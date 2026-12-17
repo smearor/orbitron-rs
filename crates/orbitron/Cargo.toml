@@ -1,0 +1,22 @@
+[package]
+name = "orbitron"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "The Orbitron typeface as embedded font assets for the Smearor ecosystem - 4 OpenType variants behind `EmbeddedFont` tables."
+
+[features]
+default = []
+# every bundled variant
+all = ["black", "bold", "light", "medium"]
+black = []
+bold = []
+light = []
+medium = []
+
+[dependencies]
+smearor-commons-font.workspace = true
